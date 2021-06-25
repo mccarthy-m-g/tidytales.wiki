@@ -1,5 +1,3 @@
-# Citations
-
 See the [Distill documentation](https://rstudio.github.io/distill/citations.html).
 
 ## Citing sources

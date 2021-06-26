@@ -1,3 +1,14 @@
+## Packages
+
+When referring to packages, they should be emphasized in bold text in their first mention, and plain text thereafter.
+
+- Do: The **distill** package is awesome. Have you tried distill?
+- Do: **distill** is an awesome package. I first started using distill last year.
+- Don’t: The distill package is awesome. I love **distill**.
+- Don’t: The *distill* package is awesome. I love distill.
+
+Consider citing the author of the package when introducing it too.
+
 ## Inline code and math
 
 Sentences should not start with inline code.

@@ -4,6 +4,8 @@
 - patchwork
 - gganimate
 - ggtext
+- ggfx
+- ggshadow
 - ggthemes
 - magick
 - [paintr](https://github.com/cj-holmes/paintr)

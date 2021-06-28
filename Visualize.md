@@ -9,3 +9,4 @@
 - ggthemes
 - magick
 - [paintr](https://github.com/cj-holmes/paintr)
+- [rayshader](https://github.com/tylermorganwall/rayshader)

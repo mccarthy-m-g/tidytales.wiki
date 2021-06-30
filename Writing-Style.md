@@ -20,3 +20,7 @@ This rule applies to inline math too.
 
 - Do: The variable *t* represents the number of seconds elapsed.
 - Don’t: *t* represents the number of seconds elapsed.
+
+## Code Chunks
+
+Follow the [tidyverse style guide](https://style.tidyverse.org/)

@@ -5,4 +5,5 @@
 - dtplyr
 - dbplyr
 - multidplyr
-- janitor 
+- janitor
+- [scales](https://github.com/r-lib/scales)

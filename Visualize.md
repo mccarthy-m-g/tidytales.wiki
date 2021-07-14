@@ -1,5 +1,7 @@
 ## R packages
 
+### Plots
+
 - ggplot2
 - patchwork
 - gganimate
@@ -12,4 +14,7 @@
 - [paintr](https://github.com/cj-holmes/paintr)
 - [camcorder](https://github.com/thebioengineer/camcorder)
 - [rayshader](https://github.com/tylermorganwall/rayshader)
+
+### Tables
+
 - [gt](https://github.com/rstudio/gt/)

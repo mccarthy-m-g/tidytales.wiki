@@ -14,6 +14,7 @@
 - [paintr](https://github.com/cj-holmes/paintr)
 - [camcorder](https://github.com/thebioengineer/camcorder)
 - [rayshader](https://github.com/tylermorganwall/rayshader)
+- [thematic](https://github.com/rstudio/thematic/)
 
 ### Tables
 

@@ -1,0 +1,1 @@
+© Copyright [Michael McCarthy](https://github.com/mccarthy-m-g)

@@ -1,1 +1,1 @@
-Return to [Tidy Tales](https://tidytales.ca/) or my [personal site](https://michaelmccarthy.tidytales.ca/)
+Return to [Tidy Tales](https://tidytales.ca/) or my [Personal Site](https://michaelmccarthy.tidytales.ca/)
